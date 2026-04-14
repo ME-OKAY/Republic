@@ -149,6 +149,7 @@ const styles = StyleSheet.create({
   content: { padding: 20 },
   typeBadge: { alignSelf: 'flex-start', paddingHorizontal: 10, paddingVertical: 4, borderRadius: 8, marginBottom: 12 },
   title: { fontSize: 28, fontWeight: '900', marginBottom: 15, letterSpacing: -0.5 },
+  author: { fontSize: 12, fontWeight: '700', letterSpacing: 1, textTransform: 'uppercase' },
   desc: { fontSize: 15, lineHeight: 24, marginBottom: 25 },
   card: { padding: 25, borderRadius: 28, borderWidth: 1, marginBottom: 20 },
   fundingHeader: { flexDirection: 'row', justifyContent: 'space-between', marginBottom: 20 },
