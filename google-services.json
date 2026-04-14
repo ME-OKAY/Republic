@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "730296420608",
+    "project_id": "republic-f55d3",
+    "storage_bucket": "republic-f55d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730296420608:android:f649261f089f6886184be5",
+        "android_client_info": {
+          "package_name": "com.republic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq0Qbq0bnnveqQtoNQor8l2GeVK0JHjso"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
